@@ -15,7 +15,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir project
-          unzip -o MIKO-GitHub-Build.zip -d project
+          unzip -o MIKO-GitHub-Build-v2.zip -d project
 
       - uses: actions/setup-java@v4
         with:
