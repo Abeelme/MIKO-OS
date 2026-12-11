@@ -16,6 +16,7 @@ jobs:
           mkdir project
           unzip -o MIKO-GitHub-Build-v4.zip -d project
 
+          cat project/app/build.gradle
           
 
       - uses: actions/setup-java@v4
@@ -54,5 +55,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: MIKO-APK
+          name: MIKO-APK-v4
           path: project/app/build/outputs/apk/debug/*.apk
